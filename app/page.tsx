@@ -14,6 +14,14 @@ type Post = {
 // Update updatedAt when the local project content changes.
 const posts: Post[] = [
   {
+    title: "Tax-Loss Selling Pressure",
+    updatedAt: "2026-12-13T13:37:21-06:00",
+    repository: "tax-loss-harvesting",
+    blurb: "Do the year's biggest losers fall in December and rebound in January? Tested on 2010–2025 prices.",
+    url: "/tax-loss-harvesting",
+    status: "open",
+  },
+  {
     title: "Tradingewww",
     updatedAt: "2026-09-26T22:15:13-05:00",
     blurb: "Some visualiztions i have been using",
