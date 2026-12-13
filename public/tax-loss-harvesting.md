@@ -1,6 +1,6 @@
 # Is There Still Tax-Loss Selling Pressure in December?
 
-Every December, investors can sell stocks that lost money during the year. The loss lowers their tax bill. This is called **tax-loss harvesting**. If enough investors sell the same losing stocks at the same time, those stocks should fall further in December and bounce back in early January, when the selling stops.
+Every December, investors can sell stocks that lost money during the year. The loss lowers their tax bill. This is called **tax-loss harvesting**. So, based on common sense, we can predict that there will be a trend that those stocks should fall further in December and bounce back in early January, when the selling stops.
 
 Older research found this pattern. I wanted to know whether it still shows up in stock prices from 2010 to 2025.
 
@@ -66,4 +66,3 @@ This matches a broader idea: **beta is easy, alpha is hard.** Beta is the return
 
 A fairer test would use the whole market, including companies that no longer trade, for example from CRSP.
 
-The code, data list, and full results are [on GitHub](https://github.com/playoung2818/tax-loss-harvesting).
