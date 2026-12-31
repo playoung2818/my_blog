@@ -1,8 +1,8 @@
 # Is There Still Tax-Loss Selling Pressure in December?
 
-Every December, investors can sell stocks that lost money during the year. The loss lowers their tax bill. This is called **tax-loss harvesting**. So, based on common sense, we can predict that there will be a trend that those stocks should fall further in December and bounce back in early January, when the selling stops.
+By the end of the year, we can sell stocks that lost money during the year. The loss lowers our tax bill. This is called **tax-loss harvesting**. So, based on common sense, we can predict that there will be a trend that those stocks should fall further in December and bounce back in early January, when the selling stops.
 
-Older research found this pattern. I wanted to know whether it still shows up in stock prices from 2010 to 2025.
+There's some research found this pattern. I wantto know whether it still shows up in stock prices recently (2010 - 2025).
 
 **Short answer: no.** I could not find a consistent December drop or January rebound.
 
@@ -10,7 +10,7 @@ Older research found this pattern. I wanted to know whether it still shows up in
 
 ## How I tested it
 
-I used daily prices for 1,088 stocks that are in the S&P 500 or the S&P 600 today. The S&P 600 adds smaller companies, where the effect should be strongest.
+I used daily prices for 1,088 stocks that are in the S&P 500 
 
 For each year from 2010 to 2025:
 
