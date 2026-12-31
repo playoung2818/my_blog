@@ -7,3 +7,6 @@
 
 
 10/11/2026 - Seperate my handwritten words apart from AI generated, take my words are clean and spontaneous mind. But do we know about mind? or soul?
+
+
+12/30/2025 - I have a macbook and a Raspberry Pi. Macbook is powerful but would sleep at night, Raspberry always on but barely support agent coding. I found myself keep pushing everything to pi just want to feel like there's a server always running, but question is, do we really need a server at all?
