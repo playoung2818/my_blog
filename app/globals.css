@@ -627,6 +627,67 @@ a {
   color: var(--text-secondary, inherit);
 }
 
+/* Notes page: a diary written on the ruled lines. Every height is a multiple of the 27px rule. */
+.page-shell.diary {
+  --rule: 27px;
+  padding-top: calc(var(--rule) * 2);
+}
+
+.diary .doc-content {
+  position: relative;
+  top: 4px;
+  display: block;
+  padding: 0;
+  font-family: var(--font-caveat), var(--font-chinese), cursive;
+  font-size: 23px;
+}
+
+.diary .markdown-body :is(h1, h3, p, ol, li) {
+  margin: 0;
+  line-height: var(--rule);
+}
+
+.diary .markdown-body h1 {
+  margin-bottom: var(--rule);
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.diary .markdown-body h3 {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.diary .markdown-body h3:not(h1 + h3) {
+  margin-top: calc(var(--rule) * 2);
+}
+
+.diary .markdown-body ol {
+  margin-top: var(--rule);
+  padding-left: 1.2em;
+  list-style: decimal;
+}
+
+.diary .markdown-body li + li {
+  margin-top: var(--rule);
+}
+
+.diary .markdown-body a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  body:has(.diary) {
+    --notebook-divider-position: 26px;
+  }
+
+  .page-shell.center-shell.diary {
+    padding-left: 38px;
+  }
+}
+
 .photo-journal {
   display: grid;
   gap: 42px;
